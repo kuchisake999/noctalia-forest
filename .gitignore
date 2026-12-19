@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.log
+*.bak
+*.key
+*.pem
+.env
+.env.*
+*~
+**/prefs.js
+**/cookies.sqlite*
+**/recently_used.json
+**/usage_counts.json
+**/plugins/data/
+**/plugins/sources/
+**/state.toml
