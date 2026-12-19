@@ -1,0 +1,11 @@
+schema_version = 1
+
+[browser]
+color_scheme = "auto"
+density = "comfortable"
+list_icon_size = 24
+grid_icon_size = 80
+sidebar_width = 204
+corner_radius_scale = 0.80
+background_opacity = 1.0
+show_preview = false

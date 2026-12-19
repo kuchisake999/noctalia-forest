@@ -1,0 +1,2 @@
+https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261204-slr/proton-cachyos-11.0-20261204-slr-x86_64_v3.tar.xz
+96c797752cfb8bf51e8f735e8d20a8149c346454fc8ded2ccba7b7797e802f20cd995e67c41f5f4c02041d7dc7a4dc13ab8805831db29e1cab12d788269d73b7  proton-cachyos-11.0-20261204-slr-x86_64_v3.tar.xz

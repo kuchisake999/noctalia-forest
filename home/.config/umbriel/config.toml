@@ -1,0 +1,153 @@
+[general]
+show_cheatsheet = false
+# Автозапуск (нужен агент polkit для Hiddify TUN/системных действий)
+autostart = ["/usr/lib/polkit-kde-authentication-agent-1", "noctalia"]
+
+[input.cursor]
+theme = "capitaine-cursors"
+size = 24
+
+[input.keyboard]
+layout = "us,ru"
+options = "grp:alt_shift_toggle"
+track_layout = "global"
+
+[keybinds]
+"Mod+F1" = { action = "cheatsheet-toggle", repeat = false }
+"Mod+Shift+S" = { action = "spawn noctalia msg screenshot-region --freeze-screen --no-confirm-region --no-remember-last-region --no-annotate --no-show-cursor --copy-to-clipboard --save-to-file --directory @@HOME@@/Pictures/Screenshots --format png --no-pipe-to-command", repeat = false }
+"Mod+T" = { action = "spawn noctalia msg panel-toggle noctalia/timer:panel", repeat = false }
+"Mod+W" = { action = "spawn noctalia msg desktop-widgets-toggle", repeat = false }
+"Mod+Shift+W" = { action = "spawn noctalia msg desktop-widgets-toggle-edit", repeat = false }
+"Mod+Space" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
+"Mod+Escape" = { action = "spawn noctalia msg panel-toggle session", repeat = false }
+# Запуск приложений
+"Mod+Return" = { action = "spawn kitty", repeat = false }
+"Mod+D" = { action = "spawn fuzzel", repeat = false }
+"Mod+E" = { action = "spawn luciole", repeat = false }
+
+# Управление окнами
+"Mod+Q" = { action = "window-close", repeat = false }
+"Mod+F" = { action = "window-toggle-maximize", repeat = false }
+"Mod+Shift+F" = { action = "window-toggle-fullscreen", repeat = false }
+"Mod+V" = { action = "window-toggle-floating", repeat = false }
+
+# Фокус и перемещение окон
+"Mod+Left" = "window-focus-left"
+"Mod+Right" = "window-focus-right"
+"Mod+Shift+Left" = "column-move-left"
+"Mod+Shift+Right" = "column-move-right"
+
+# Переключение воркспейсов
+"Mod+1" = "workspace-switch --index 1"
+"Mod+2" = "workspace-switch --index 2"
+"Mod+3" = "workspace-switch --index 3"
+"Mod+4" = "workspace-switch --index 4"
+"Mod+5" = "workspace-switch --index 5"
+"Mod+6" = "workspace-switch --index 6"
+"Mod+7" = "workspace-switch --index 7"
+"Mod+8" = "workspace-switch --index 8"
+"Mod+9" = "workspace-switch --index 9"
+"Mod+Shift+1" = "window-move-to-workspace --index 1"
+"Mod+Shift+2" = "window-move-to-workspace --index 2"
+"Mod+Shift+3" = "window-move-to-workspace --index 3"
+"Mod+Shift+4" = "window-move-to-workspace --index 4"
+"Mod+Shift+5" = "window-move-to-workspace --index 5"
+"Mod+Shift+6" = "window-move-to-workspace --index 6"
+"Mod+Shift+7" = "window-move-to-workspace --index 7"
+"Mod+Shift+8" = "window-move-to-workspace --index 8"
+"Mod+Shift+9" = "window-move-to-workspace --index 9"
+
+# Системные команды
+"Mod+Shift+E" = "session-quit"
+
+
+# Forest • геометрия и анимация
+[layout]
+gap = 9
+
+[appearance]
+border_width = 1
+corner_radius = 10
+
+[appearance.blur]
+passes = 2
+radius = 4
+saturation = 1.0
+
+[appearance.shadow]
+enabled = true
+offset_x = 0
+offset_y = 3
+softness = 13
+
+[appearance.tab_bar]
+font = "Inter Medium 10"
+
+[appearance.title_bar]
+font = "Inter Medium 10"
+button_background = false
+
+[animation]
+enabled = true
+duration_ms = 185
+
+[animation.windows_in]
+scale = 0.96
+curve = "easeout"
+duration_ms = 165
+
+[animation.windows_out]
+scale = 0.975
+curve = "easeout"
+duration_ms = 135
+
+[animation.workspaces]
+curve = "easeout"
+duration_ms = 205
+
+[animation.border]
+curve = "easeout"
+duration_ms = 115
+
+[animation.overview]
+curve = "easeout"
+duration_ms = 190
+
+[colors]
+background = "#121415FF"
+backdrop = "#101213FF"
+accent_primary = "#DFE2E2FF"
+accent_secondary = "#ACB2B3FF"
+text_primary = "#E8EAEAFF"
+text_muted = "#ACB0B1FF"
+insert_hint = "#DADEDF50"
+shadow = "#00000066"
+
+[colors.border]
+focused = "#747B7DFF"
+unfocused = "#303435FF"
+outer = "#101213FF"
+
+[colors.overview]
+background_tint = "#0B0D0F78"
+badge = "#E0E2E2FF"
+workspace_background = "#10121380"
+
+[colors.tab_bar]
+background = "#161819FF"
+text = "#ADB2B3FF"
+active = "#D2D7D7FF"
+active_text = "#101213FF"
+active_unfocused = "#35393AFF"
+active_unfocused_text = "#E3E5E5FF"
+urgent = "#E5DCD2FF"
+urgent_text = "#101213FF"
+
+[colors.title_bar]
+background = "#1A1D1EFF"
+background_unfocused = "#151718FF"
+text = "#EFF0F0FF"
+text_unfocused = "#A4A9A9FF"
+close = "#E1E3E3FF"
+minimize = "#A5AAAAFF"
+maximize = "#C8CCCCFF"

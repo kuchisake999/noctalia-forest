@@ -1,0 +1,38 @@
+{
+  "dotnetrob/cat": {
+    "version": "1.4.0",
+    "author": "DotNetRob",
+    "license": "MIT",
+    "source": "https://github.com/noctalia-dev/community-plugins/tree/2aa247e8fcfee57e520048e02eca3e33dfebfe67/cat"
+  },
+  "noctalia/bongocat": {
+    "version": "1.1.4",
+    "author": "noctalia",
+    "license": "MIT",
+    "source": "https://github.com/noctalia-dev/official-plugins/tree/21e572e96396b032b1c493f3686e5c68672d4f83/bongocat"
+  },
+  "noctalia/lyrics": {
+    "version": "1.3.0",
+    "author": "noctalia",
+    "license": "MIT",
+    "source": "https://github.com/noctalia-dev/official-plugins/tree/21e572e96396b032b1c493f3686e5c68672d4f83/lyrics"
+  },
+  "noctalia/timer": {
+    "version": "1.5.1",
+    "author": "noctalia",
+    "license": "MIT",
+    "source": "https://github.com/noctalia-dev/official-plugins/tree/21e572e96396b032b1c493f3686e5c68672d4f83/timer"
+  },
+  "noctalia/umbriel-companion": {
+    "version": "1.4.1",
+    "author": "noctalia",
+    "license": "MIT",
+    "source": "https://github.com/noctalia-dev/official-plugins/tree/21e572e96396b032b1c493f3686e5c68672d4f83/umbriel-companion"
+  },
+  "noctalia/wallhaven": {
+    "version": "1.6.0",
+    "author": "noctalia",
+    "license": "MIT",
+    "source": "https://github.com/noctalia-dev/official-plugins/tree/21e572e96396b032b1c493f3686e5c68672d4f83/wallhaven"
+  }
+}

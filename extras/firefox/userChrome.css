@@ -1,0 +1,71 @@
+/* Forest | Firefox 162. Normal browser chrome only. */
+@-moz-document url("chrome://browser/content/browser.xhtml") {
+  @media (forced-colors: none) and (prefers-contrast: no-preference) {
+    :root:not([privatebrowsingmode]) #navigator-toolbox {
+      color-scheme: dark !important;
+      font-family: "Inter", sans-serif !important;
+      font-size: 13px !important;
+      background-color: #121415 !important;
+      color: #e5e8e8 !important;
+      --toolbox-background-color: #121415 !important;
+      --toolbox-background-color-inactive: #141617 !important;
+      --toolbox-text-color: #e1e4e4 !important;
+      --toolbox-text-color-inactive: #b7bcbc !important;
+      --toolbar-background-color: #191b1c !important;
+      --toolbar-text-color: #e3e6e6 !important;
+      --toolbar-field-background-color: #101213 !important;
+      --toolbar-field-background-color-focus: #1d2021 !important;
+      --toolbar-field-border-color: #303435 !important;
+      --toolbar-field-border-color-focus: #909899 !important;
+      --toolbar-field-text-color: #e3e6e6 !important;
+      --toolbar-field-text-color-focus: #f3f5f5 !important;
+      --toolbarbutton-background-color-hover: #323637 !important;
+      --toolbarbutton-background-color-active: #414647 !important;
+      --toolbarbutton-border-radius: 7px !important;
+      --tabs-navbar-separator-color: transparent !important;
+      --chrome-content-separator-color: #282b2c !important;
+      --tab-background-color-hover: #252829 !important;
+      --tab-background-color-selected: #303435 !important;
+      --tab-text-color: #b9bebe !important;
+      --tab-text-color-hover: #f4f6f6 !important;
+      --tab-text-color-selected: #fafbfb !important;
+      --tab-border-color-selected: #44494a !important;
+      --tab-border-radius: 8px !important;
+      --tab-box-shadow-selected: none !important;
+      --urlbarview-border-radius: 9px !important;
+      border-bottom: 1px solid #2a2d2e !important;
+    }
+
+    :root:not([privatebrowsingmode]) #TabsToolbar {
+      background-color: #121415 !important;
+    }
+
+    :root:not([privatebrowsingmode]) #nav-bar {
+      background-color: #191b1c !important;
+      box-shadow: none !important;
+    }
+
+    :root:not([privatebrowsingmode]) .tabbrowser-tab[selected] .tab-label {
+      font-weight: 600 !important;
+    }
+
+    :root:not([privatebrowsingmode]) #urlbar-input::selection {
+      background-color: #e0e4e4 !important;
+      color: #111314 !important;
+    }
+
+    :root:not([privatebrowsingmode]) #urlbar {
+      font-family: "Inter", sans-serif !important;
+      --lwt-toolbar-field-highlight: #e0e4e4 !important;
+      --lwt-toolbar-field-highlight-text: #111314 !important;
+      --urlbarview-background-color-hover: #303435 !important;
+      --urlbarview-background-color-selected: #42494b !important;
+      --urlbarview-text-color-selected: #ffffff !important;
+      --urlbarview-text-color-action: #cad3d3 !important;
+      --urlbarview-text-color-secondary: #c3cccc !important;
+      --urlbar-background-color: #101213 !important;
+      --urlbar-background-color-focus: #1d2021 !important;
+      --urlbar-background-border-radius: 8px !important;
+    }
+  }
+}

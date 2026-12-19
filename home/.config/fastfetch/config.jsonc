@@ -1,0 +1,22 @@
+{
+  "logo": {
+    "type": "file",
+    "source": "~/.config/fastfetch/ridge.txt",
+    "color": { "1": "white", "2": "light_black" },
+    "padding": { "left": 2, "right": 4, "top": 0 }
+  },
+  "display": {
+    "separator": "  ",
+    "color": { "keys": "light_black", "title": "white", "output": "white" }
+  },
+  "modules": [
+    { "type": "title", "format": "{user-name}  /  {host-name}" },
+    { "type": "os", "key": "os    ", "format": "{name}" },
+    { "type": "kernel", "key": "kernel", "format": "{release}" },
+    { "type": "wm", "key": "wm    ", "format": "{pretty-name} · {protocol-name}" },
+    { "type": "cpu", "key": "cpu   ", "format": "{name}" },
+    { "type": "gpu", "key": "gpu   ", "format": "{name}" },
+    { "type": "memory", "key": "ram   ", "format": "{used} / {total}" },
+    { "type": "uptime", "key": "up    " }
+  ]
+}

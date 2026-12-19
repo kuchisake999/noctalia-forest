@@ -1,0 +1,109 @@
+[shell]
+polkit_agent = false
+corner_radius_scale = 0.80
+font_family = "Inter"
+app_icon_color = "#D8DCDC"
+button_borders = false
+card_borders = false
+
+[shell.launcher]
+layout = "simple"
+categories = false
+pinned = ["firefox", "kitty", "dev.noctalia.luciole", "steam"]
+compact = true
+colorize_icons = true
+show_app_origin_indicator = false
+
+[shell.window_switcher]
+colorize_icons = true
+
+[shell.panel]
+launcher_placement = "floating"
+session_placement = "floating"
+session_position = "center"
+
+[shell.screenshot]
+directory = "@@HOME@@/Pictures/Screenshots"
+region_dim_opacity = 0.50
+
+[audio]
+colorize_icons = true
+
+[notification]
+colorize_icons = true
+
+[shell.animation]
+enabled = true
+speed = 1.12
+
+[bar.default]
+position = "top"
+start = ["launcher", "workspaces", "bar"]
+center = ["clock"]
+end = ["tray", "keyboard_layout", "volume", "wallpaper", "control-center"]
+thickness = 32
+padding = 13
+widget_spacing = 12
+background_opacity = 0.96
+concave_edge_corners = false
+radius = 10
+margin_edge = 9
+margin_ends = 9
+margin_opposite_edge = 0
+shadow = false
+capsule = false
+
+[theme]
+source = "wallpaper"
+mode = "dark"
+wallpaper_scheme = "m3-monochrome"
+
+[theme.templates]
+builtin_ids = ["luciole"]
+
+[wallpaper]
+directory = "@@HOME@@/Pictures/Wallpapers"
+transition = ["fade"]
+transition_duration = 550.0
+
+[widget.launcher]
+glyph = "torii"
+scale = 1.13
+
+[widget.bar]
+type = "noctalia/umbriel-companion:bar"
+color = "#BEC4C4"
+
+[widget.tray]
+colorize_icons = true
+
+[widget.keyboard_layout]
+show_glyph = false
+font_weight = 600
+font_scale = 0.94
+
+[widget.wallpaper]
+glyph = "mountain"
+
+[widget.volume]
+peek = true
+peek_delay_ms = 120
+
+[widget.clock]
+type = "clock"
+format = "{:%d.%m   ·   %H:%M}"
+font_weight = 600
+
+[widget.workspaces]
+type = "workspaces"
+show_labels = false
+pill_scale = 0.53
+active_pill_size = 2.8
+inactive_pill_size = 1.0
+focused_color = "#EFF1F1"
+occupied_color = "#A7AFAF"
+empty_color = "#656B6D"
+
+[desktop_widgets]
+enabled = true
+schema_version = 2
